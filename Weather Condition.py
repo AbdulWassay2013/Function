@@ -1,0 +1,6 @@
+def weather_condition():
+    print("The Weather is Pleasant in", spring)
+    print("The Weather is Same in ", autumn)
+spring = "Autumn"
+autumn = "Spring"
+weather_condition()
